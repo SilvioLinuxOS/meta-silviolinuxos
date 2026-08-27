@@ -34,7 +34,7 @@ bitbake silviolinux-image-xfce
 
 # Minimal
 
-bitbake silviolinux-image-xfce-minimal
+bitbake silviolinux-image
 
 # Imagens Geradas Para 32-Bits
 build/tmp/deploy/images/genericx86/
