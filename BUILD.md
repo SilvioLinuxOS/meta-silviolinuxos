@@ -9,7 +9,7 @@
 git clone -b scarthgap git://git.yoctoproject.org/poky/
 cd poky
 source oe-init-build-env
-git clone https://codeberg.org/SilvioRamalhoNeto/meta-silviolinux.git
+git clone -b aurora https://codeberg.org/SilvioRamalhoNeto/meta-silviolinux.git
 bitbake-layers add-layer ../meta-silviolinux
 nano ../build/conf/local.conf
 
@@ -34,7 +34,7 @@ bitbake silviolinux-image-xfce
 
 # Minimal
 
-bitbake silviolinux-image-xfce-minimal
+bitbake silviolinux-image
 
 # Imagens Geradas Para 32-Bits
 build/tmp/deploy/images/genericx86/

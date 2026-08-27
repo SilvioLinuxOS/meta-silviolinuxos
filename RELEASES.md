@@ -8,7 +8,7 @@ As imagens oficiais prontas e pré-compiladas do SilvioLinux estão disponíveis
 
 ## Página Oficial de Releases
 
-# (https://codeberg.org/SilvioRamalhoNeto/meta-silviolinux/releases/)
+# https://github.com/SilvioLinuxOS/meta-silviolinuxos/releases/
 
 ## Imagens Disponíveis
 
@@ -25,8 +25,13 @@ As releases podem incluir:
 
 Acesse:
 
-https://codeberg.org/SilvioRamalhoNeto/meta-silviolinux/releases/
+# Mirror
 
+[https://codeberg.org/SilvioRamalhoNeto/meta-silviolinux/releases/
+]
+
+# Oficial 
+https://github.com/SilvioLinuxOS/meta-silviolinuxos/releases/
 ## Verificação de Integridade
 
 Algumas releases podem incluir:
